@@ -55,7 +55,7 @@ function App() {
       <header className="topbar">
         <div className="brand">
           <div>
-            <h1>Fake Store</h1>
+            <h1>Snehitha's store</h1>
             <p>Browse products from the Fake Store API</p>
           </div>
         </div>
